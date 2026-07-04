@@ -100,5 +100,3 @@ npm run typecheck # TypeScript check
 ```
 
 ## License
-
-MIT

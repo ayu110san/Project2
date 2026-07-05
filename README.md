@@ -100,3 +100,4 @@ npm run typecheck # TypeScript check
 ```
 
 ## License
+This project is built for educational and demonstration purposes
